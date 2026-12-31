@@ -1,260 +1,272 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#160d25">
-  <meta name="description" content="A little New Year surprise made with love for Tanushree.">
-
-  <title>Something For You, Tanushree ✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120b20">
+  <title>For Tanushree | Happy New Year 2027</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./config.js" defer></script>
+  <script src="./script.js" defer></script>
 </head>
 
 <body>
+  <div class="grain"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+  <div class="sparkles"></div>
 
-  <!-- Welcome Screen -->
-  <div class="welcome-screen" id="welcomeScreen">
-    <div class="welcome-content">
-      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+  <main>
 
-      <h1>Hey, Tanushree ✨</h1>
+    <!-- FIRST SCREEN -->
+    <section class="welcome" id="welcome">
+      <div class="tiny-label">A LITTLE SURPRISE FOR YOU</div>
+      <div class="welcome-heart">♡</div>
 
-      <p class="welcome-text">
-        I made something special for you.
-        Ready to open it?
+      <p class="welcome-kicker">Before the year begins...</p>
+
+      <h1>
+        Something <em>special</em><br>
+        is waiting for you.
+      </h1>
+
+      <p class="welcome-copy">
+        A small collection of words, memories<br>
+        and wishes made just for you.
       </p>
 
-      <button id="openBtn" class="open-btn">
-        Open Your Surprise ♥
+      <button class="open-button" id="openBtn">
+        Open Your Surprise <span>♥</span>
       </button>
-    </div>
-  </div>
+
+      <p class="tap-note">A little music makes it more special ♡</p>
+    </section>
 
 
-  <!-- Main Website -->
-  <main id="mainContent" class="main-content">
+    <!-- MAIN SURPRISE -->
+    <div class="surprise hidden" id="surprise">
 
-    <!-- Hero Section -->
-    <section class="hero section-pad">
-      <div class="hero-content">
-        <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+      <!-- HERO -->
+      <header class="hero">
+        <div class="tiny-label" id="eyebrow">
+          A NEW CHAPTER • A BEAUTIFUL YOU
+        </div>
 
-        <h1>
-          Something For
-          <span>Tanushree</span>
+        <p class="script-line">
+          For someone who makes ordinary moments feel special
+        </p>
+
+        <h1 id="headline">
+          Happy New<br>
+          <em>Year, Tanushree.</em>
         </h1>
 
-        <p class="hero-text">
-          A little collection of moments, feelings and wishes
-          made especially for you.
+        <p class="hero-copy" id="intro">
+          May 2027 bring you the kind of happiness<br>
+          that stays long after the celebrations end.
         </p>
 
-        <div class="hero-year">2027</div>
+        <div class="year">20<span>27</span></div>
 
-        <p class="scroll-text">SCROLL TO EXPLORE ↓</p>
-      </div>
-    </section>
-
-
-    <!-- Introduction -->
-    <section class="intro section-pad">
-      <p class="eyebrow">BEFORE THE YEAR BEGINS</p>
-
-      <h2>A little something from my heart</h2>
-
-      <p>
-        Some people make ordinary days feel special.
-        And you are one of those people, Tanushree.
-        This little website is just my way of making
-        the beginning of your new year memorable.
-      </p>
-    </section>
-
-
-    <!-- Memories Section -->
-    <section class="memories section-pad">
-      <p class="eyebrow">OUR LITTLE COLLECTION</p>
-
-      <h2>Beautiful Memories</h2>
-
-      <p class="section-description">
-        Every picture holds a little story.
-      </p>
-
-      <div class="photo-grid">
-
-        <figure class="memory-card photo-tall">
-          <img src="memory-1.jpg" alt="Our memory 1">
-          <figcaption>One beautiful moment</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-small">
-          <img src="memory-2.jpg" alt="Our memory 2">
-          <figcaption>A little happiness</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-small">
-          <img src="memory-3.jpg" alt="Our memory 3">
-          <figcaption>Something to remember</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-tall">
-          <img src="memory-4.jpg" alt="Our memory 4">
-          <figcaption>Special moments</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-small">
-          <img src="memory-5.jpg" alt="Our memory 5">
-          <figcaption>Forever in my memories</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-small">
-          <img src="memory-6.jpg" alt="Our memory 6">
-          <figcaption>A beautiful day</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-tall">
-          <img src="memory-7.jpg" alt="Our memory 7">
-          <figcaption>Little moments, big feelings</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-small">
-          <img src="memory-8.jpg" alt="Our memory 8">
-          <figcaption>Another lovely memory</figcaption>
-        </figure>
-
-        <figure class="memory-card photo-small">
-          <img src="memory-9.jpg" alt="Our memory 9">
-          <figcaption>And many more to come</figcaption>
-        </figure>
-
-      </div>
-    </section>
-
-
-    <!-- Personal Note -->
-    <section class="letter-section section-pad">
-      <p class="eyebrow">A NOTE FOR YOU</p>
-
-      <div class="letter-card">
-        <h2>My Dearest Tanushree,</h2>
-
-        <p>
-          I may not always find the perfect words to express
-          everything, but I hope you always know how special
-          you are.
-        </p>
-
-        <p>
-          Thank you for all the smiles, the little moments,
-          and the memories that make life beautiful.
-          I hope this year brings you endless happiness.
-        </p>
-
-        <p>
-          No matter what this new year brings,
-          I wish you nothing but the best.
-        </p>
-
-        <p class="letter-signature">
-          With love,<br>
-          Sakib
-        </p>
-      </div>
-    </section>
-
-
-    <!-- Wishes -->
-    <section class="wishes section-pad">
-      <p class="eyebrow">MY WISHES FOR YOU</p>
-
-      <h2>In 2027, I wish you...</h2>
-
-      <div class="wish-list">
-        <div class="wish-item">
-          <span>✦</span>
-          Endless happiness and beautiful smiles.
+        <div class="scroll-hint">
+          SCROLL TO UNFOLD
+          <span>↓</span>
         </div>
+      </header>
 
-        <div class="wish-item">
-          <span>✦</span>
-          Success in everything you work for.
+
+      <!-- MEMORIES -->
+
+<!-- MEMORIES -->
+<section class="section-pad memories hidden" id="memories">
+  <div class="section-tag">01 — LITTLE MOMENTS</div>
+
+  <h2>
+    Some moments<br>
+    deserve to <em>stay.</em>
+  </h2>
+
+  <p class="section-intro">
+    Not every beautiful memory needs a grand occasion.
+    Sometimes, it is simply about the people who make
+    a moment worth remembering.
+  </p>
+
+  <div class="photo-grid" id="gallery">
+
+    <figure class="photo-card photo-tall">
+      <img src="./memory-1.jpg" alt="A special memory">
+      <figcaption>One for the memories ♡</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-small">
+      <img src="./memory-2.jpg" alt="Another beautiful memory">
+      <figcaption>Little things, big meaning.</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-tall">
+      <img src="./memory-3.jpg" alt="A beautiful moment">
+      <figcaption>Moments I treasure.</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-small">
+      <img src="./memory-4.jpg" alt="A special photograph">
+      <figcaption>Forever in memories.</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-tall">
+      <img src="./memory-5.jpg" alt="One more memory">
+      <figcaption>A moment to remember ♡</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-small">
+      <img src="./memory-6.jpg" alt="A lovely memory">
+      <figcaption>Beautifully unforgettable.</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-tall">
+      <img src="./memory-7.jpg" alt="Another special moment">
+      <figcaption>Little pieces of happiness.</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-small">
+      <img src="./memory-8.jpg" alt="A treasured photograph">
+      <figcaption>Always worth remembering.</figcaption>
+    </figure>
+
+    <figure class="photo-card photo-tall">
+      <img src="./memory-9.jpg" alt="One last beautiful memory">
+      <figcaption>And many more to come... ♡</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+
+
+      <!-- LETTER -->
+      <section class="section-pad letter-section hidden" id="letterSection">
+        <div class="section-tag">02 — A NOTE FOR YOU</div>
+
+        <div class="letter-card">
+          <div class="letter-flower">✳</div>
+
+          <p class="letter-eyebrow">A few words from the heart</p>
+
+          <h2 id="noteTitle">Dear Tanushree,</h2>
+
+          <p class="letter-text" id="letter">
+            As this new year begins, I just want to wish you
+            endless reasons to smile. May your days be lighter,
+            your dreams feel closer, and may you always find
+            little moments that remind you how wonderful life
+            can be.
+          </p>
+
+          <div class="letter-sign" id="signature">
+            With love, always ♡
+          </div>
         </div>
+      </section>
 
-        <div class="wish-item">
-          <span>✦</span>
-          Peace, good health and countless blessings.
+
+      <!-- WISHES -->
+      <section class="section-pad wishes-section hidden" id="wishes">
+        <div class="section-tag">03 — MY WISH FOR YOU</div>
+
+        <h2>
+          May your 2027<br>
+          be filled with <em>magic.</em>
+        </h2>
+
+        <div class="wish-list">
+          <div><span>01</span><p>Peace in your heart</p><b>✧</b></div>
+          <div><span>02</span><p>Courage for every dream</p><b>✧</b></div>
+          <div><span>03</span><p>Reasons to smile every day</p><b>✧</b></div>
+          <div><span>04</span><p>Memories worth keeping forever</p><b>✧</b></div>
         </div>
+      </section>
 
-        <div class="wish-item">
-          <span>✦</span>
-          More dreams, adventures and unforgettable memories.
+
+      <!-- FINAL NEW YEAR WISH -->
+      <section class="new-year-wish hidden" id="newYearWish">
+
+        <div class="wish-glow"></div>
+
+        <div class="wish-content">
+
+          <div class="wish-top">✦ A SPECIAL MESSAGE ✦</div>
+
+          <div class="big-heart">♡</div>
+
+          <p class="wish-pretitle">To the one who makes life beautiful</p>
+
+          <h2 class="dearest">
+            My Dearest
+            <span>Tanushree</span>
+          </h2>
+
+          <div class="gold-line"></div>
+
+          <p class="wish-message">
+            As we step into 2027, I just want you to know...
+          </p>
+
+          <p class="wish-message main-message">
+            You make my world brighter, my days happier
+            and my heart fuller. Thank you for being you.
+          </p>
+
+          <p class="wish-message">
+            Here's to more dreams, more memories,
+            and a lifetime together...
+          </p>
+
+          <div class="new-year-number">2027</div>
+
+          <h3 class="happy-new-year">
+            Happy New Year,
+            <span>Tanushree!</span>
+          </h3>
+
+          <p class="love-line">I love you ♡</p>
+
+          <div class="gold-line"></div>
+
+          <p class="always-yours">Always yours,</p>
+
+          <p class="final-signature">Sakib</p>
+
+          <div class="final-hearts">♡ &nbsp; ✦ &nbsp; ♡</div>
+
         </div>
-      </div>
-    </section>
+      </section>
 
 
-    <!-- Final New Year Wish -->
-    <section class="new-year-wish section-pad" id="newYearWish">
-
-      <div class="wish-content">
-        <p class="eyebrow">A BRAND NEW BEGINNING</p>
-
-        <div class="wish-year">2027</div>
-
-        <h2>My Dearest Tanushree</h2>
-
-        <p>
-          As we step into 2027, I just want you to know...
+      <!-- FOOTER -->
+      <footer class="footer hidden" id="footer">
+        <div class="footer-heart">♡</div>
+        <p class="footer-small">
+          A NEW YEAR. A NEW PAGE. MORE BEAUTIFUL MOMENTS.
         </p>
+        <h2>Here's to <em>you.</em></h2>
+        <p class="footer-year">HAPPY NEW YEAR 2027</p>
+        <p class="footer-sign">Made with love by Sakib ♥</p>
+      </footer>
 
-        <p>
-          You make my world brighter, my days happier
-          and my heart fuller. Thank you for being you.
-        </p>
-
-        <p>
-          Here's to more dreams, more memories,
-          and a lifetime together...
-        </p>
-
-        <h3>Happy New Year, Tanushree!</h3>
-
-        <p class="love-text">I love you ♥</p>
-
-        <p class="final-signature">
-          Always yours,<br>
-          <span>Sakib</span>
-        </p>
-      </div>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer class="footer" id="footer">
-      <p>Made with love, just for Tanushree</p>
-      <span>✦ 2027 ✦</span>
-    </footer>
-
+    </div>
   </main>
 
 
-  <!-- Background Music -->
-  <audio id="backgroundMusic" loop preload="auto">
-    <source src="our-song.mp3" type="audio/mpeg">
+  <!-- BACKGROUND MUSIC -->
+  <audio id="backgroundMusic" preload="auto" loop>
+    <source src="./our-song.mp3" type="audio/mpeg">
   </audio>
-
-
-  <script src="config.js"></script>
-  <script src="script.js"></script>
 
 </body>
 </html>
