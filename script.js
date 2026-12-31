@@ -15,11 +15,11 @@ document.getElementById("openBtn").addEventListener("click", () => {
 });
 
 const memories = [
-  {src:"assets/photos/memory-1.jpg", caption:"A lovely little day"},
-  {src:"assets/photos/memory-2.jpg", caption:"Smiles worth remembering"},
-  {src:"assets/photos/memory-3.jpg", caption:"A moment together"},
-  {src:"assets/photos/memory-4.jpg", caption:"Colourful memories"},
-  {src:"assets/photos/memory-5.jpg", caption:"One more favourite"}
+  {src:"memory-1.jpg", caption:"A lovely little day"},
+  {src:"memory-2.jpg", caption:"Smiles worth remembering"},
+  {src:"memory-3.jpg", caption:"A moment together"},
+  {src:"memory-4.jpg", caption:"Colourful memories"},
+  {src:"memory-5.jpg", caption:"One more favourite"}
 ];
 const gallery = document.getElementById("gallery");
 memories.forEach((memory, index) => {
